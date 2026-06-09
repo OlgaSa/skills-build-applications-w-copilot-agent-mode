@@ -1,0 +1,2 @@
+[   -6470ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://vs-pro-genai-poc-web-app-demo-a6gudfesctexgybj.swedencentral-01.azurewebsites.net/api/users/me:0
+[   -6405ms] [ERROR] Failed to load resource: the server responded with a status of 401 (Unauthorized) @ https://vs-pro-genai-poc-web-app-demo-a6gudfesctexgybj.swedencentral-01.azurewebsites.net/api/users/me:0

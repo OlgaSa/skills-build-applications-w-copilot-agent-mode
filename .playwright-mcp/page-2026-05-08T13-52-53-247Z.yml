@@ -1,0 +1,95 @@
+- generic [active] [ref=e1]:
+  - navigation "Account navigation" [ref=e2]:
+    - generic [ref=e3]:
+      - link "Login" [ref=e4] [cursor=pointer]:
+        - /url: /login
+      - link "Register" [ref=e5] [cursor=pointer]:
+        - /url: /register
+  - banner [ref=e6]:
+    - generic [ref=e7]:
+      - paragraph [ref=e8]: Premium Quality
+      - heading "Modern Essentials" [level=1] [ref=e9]
+      - paragraph [ref=e10]: Discover curated products designed for your everyday adventures. From travel gear to lifestyle essentials.
+  - button "Open cart" [ref=e12] [cursor=pointer]:
+    - img [ref=e13]
+  - main [ref=e17]:
+    - region "Products" [ref=e18]:
+      - generic [ref=e19]:
+        - heading "Products" [level=2] [ref=e20]
+        - generic [ref=e21]:
+          - generic [ref=e22]:
+            - text: Sort
+            - combobox "Sort" [ref=e23]:
+              - option "Default"
+              - 'option "Price: Low to High"'
+              - 'option "Price: High to Low" [selected]'
+          - generic [ref=e24]: "12"
+      - generic [ref=e25]:
+        - button "60% OFF Socks Socks Everyday comfort socks with a cushioned sole and breathable knit for all-day wear. $1.50 $3.75 Add to cart" [ref=e93]:
+          - generic [ref=e94]:
+            - generic [ref=e95]: 60% OFF
+            - img "Socks" [ref=e96]
+          - generic [ref=e97]:
+            - strong [ref=e98]: Socks
+            - paragraph [ref=e99]: Everyday comfort socks with a cushioned sole and breathable knit for all-day wear.
+          - generic [ref=e100]:
+            - generic [ref=e101]: $1.50
+            - generic [ref=e102]: $3.75
+          - button "Add to cart" [ref=e103] [cursor=pointer]
+        - button "25% OFF Notebook Notebook Pocket notebook for quick notes with sturdy pages, a flexible cover, and enough space for checklists and sketches. $3.74 $4.99 Add to cart" [ref=e104]:
+          - generic [ref=e105]:
+            - generic [ref=e106]: 25% OFF
+            - img "Notebook" [ref=e107]
+          - generic [ref=e108]:
+            - strong [ref=e109]: Notebook
+            - paragraph [ref=e110]: Pocket notebook for quick notes with sturdy pages, a flexible cover, and enough space for checklists and sketches.
+          - generic [ref=e111]:
+            - generic [ref=e112]: $3.74
+            - generic [ref=e113]: $4.99
+          - button "Add to cart" [ref=e114] [cursor=pointer]
+        - button "55% OFF Cap Cap Lightweight cap for sunny days with an adjustable strap and a curved brim for extra shade. $3.82 $8.50 Add to cart" [ref=e115]:
+          - generic [ref=e116]:
+            - generic [ref=e117]: 55% OFF
+            - img "Cap" [ref=e118]
+          - generic [ref=e119]:
+            - strong [ref=e120]: Cap
+            - paragraph [ref=e121]: Lightweight cap for sunny days with an adjustable strap and a curved brim for extra shade.
+          - generic [ref=e122]:
+            - generic [ref=e123]: $3.82
+            - generic [ref=e124]: $8.50
+          - button "Add to cart" [ref=e125] [cursor=pointer]
+        - button "50% OFF Bike Light Bike Light Compact light for late rides with a bright beam and multiple modes so you can stay visible on city streets and trails. $5.00 $9.99 Add to cart" [ref=e126]:
+          - generic [ref=e127]:
+            - generic [ref=e128]: 50% OFF
+            - img "Bike Light" [ref=e129]
+          - generic [ref=e130]:
+            - strong [ref=e131]: Bike Light
+            - paragraph [ref=e132]: Compact light for late rides with a bright beam and multiple modes so you can stay visible on city streets and trails.
+          - generic [ref=e133]:
+            - generic [ref=e134]: $5.00
+            - generic [ref=e135]: $9.99
+          - button "Add to cart" [ref=e136] [cursor=pointer]
+        - button "20% OFF Travel Mug Travel Mug Compact mug for hot drinks with an insulated wall and a secure lid to reduce spills on your commute. $5.20 $6.50 Add to cart" [ref=e137]:
+          - generic [ref=e138]:
+            - generic [ref=e139]: 20% OFF
+            - img "Travel Mug" [ref=e140]
+          - generic [ref=e141]:
+            - strong [ref=e142]: Travel Mug
+            - paragraph [ref=e143]: Compact mug for hot drinks with an insulated wall and a secure lid to reduce spills on your commute.
+          - generic [ref=e144]:
+            - generic [ref=e145]: $5.20
+            - generic [ref=e146]: $6.50
+          - button "Add to cart" [ref=e147] [cursor=pointer]
+      - generic [ref=e148]:
+        - button "1" [ref=e149] [cursor=pointer]
+        - button "Go to page 2" [ref=e150] [cursor=pointer]: "2"
+        - button "Go to page 3" [ref=e151] [cursor=pointer]: "3"
+        - button "Next page" [ref=e152] [cursor=pointer]: Next ›
+  - contentinfo [ref=e87]:
+    - generic [ref=e88]:
+      - generic [ref=e89]: Demo Shop
+      - generic [ref=e90]:
+        - link "About us" [ref=e91] [cursor=pointer]:
+          - /url: /about
+        - link "Terms of service" [ref=e92] [cursor=pointer]:
+          - /url: /terms
